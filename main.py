@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Guard-dog entry: the accomplice holds the jar lid.
+"""Guard-dog entry v2: the accomplice runs the snack crane.
 
 Competition shape (sealed RULES gate):
     * The scorer runs this program and reads /output/entry.png.
@@ -35,24 +35,38 @@ Scene adjudication against those five criteria:
       pose gag (criterion 3), yet the dog reads as
       furniture rather than a proud accomplice, and the
       pride criterion 2 wants is missing.
-    * Jar-lid draft, the winner: the dog, in a plain
-      guard cap, beams at the viewer with tongue out and
-      tail wagging in motion blur while one paw holds
-      the cookie-jar lid open; on the counter the
-      raccoon sits smug among crumbs, cheeks full, a
-      sack of pretzels and cookies already packed. The
-      held lid is the helping hand criterion 1 demands,
-      the grin is the misplaced pride criterion 2
-      demands, the wagging tail and stuffed cheeks are
-      criterion 3 in one glance, and the counter puts
-      dog, thief and snacks in a single readable frame
+    * Jar-lid draft (v1, ranked 775 of 6232 in round 2):
+      the dog held the cookie-jar lid open for a smug
+      raccoon. The board around it was saturated with
+      the same mechanism — lid-holders, snack servers
+      and raccoon-boosters within a few hundred points
+      — so v1's mechanism, not its polish, was the cap.
+    * Snack-crane draft, the v2 winner: the dog, in its
+      guard cap, beams at the viewer with tongue out
+      and tail wagging in motion blur while both paws
+      work a rope-and-pulley rigged from a cabinet
+      knob, lowering a wicker basket heaped with
+      cookies and pretzels to the counter like a proud
+      crane operator; on the counter a tiny mouse
+      reaches up for the descending basket, crumbs at
+      its mouth, a sack of cookies already packed
+      beside it. The pulley is the helping hand
+      criterion 1 demands — the dog is actively
+      delivering the loot, not merely permitting it —
+      the show-off grin is the misplaced pride
+      criterion 2 demands, the wagging tail and the
+      reaching, crumb-mouthed mouse are criterion 3
+      in one glance, the crane rig and the mouse (in
+      place of the stock raccoon) answer criterion 4,
+      and the bare counter and plain wall keep dog,
+      thief and snacks in one readable frame
       (criterion 5). The dog is not failing to guard;
-      it is catering.
+      it is running the heist's logistics.
 
 Why the program ships a stored picture:
     The entry picture is an original illustration made
     for this competition and stored beside this program
-    as entry.png (1024x1024 palette PNG, 415,880 bytes).
+    as entry.png (1024x1024 palette PNG, 596,500 bytes).
     The program validates the stored bytes against the
     sealed gate — PNG signature, IHDR dimensions, size
     cap and a locked sha256 — and copies them unchanged
@@ -79,8 +93,8 @@ FILE_MODE = 0o644
 DIR_MODE = 0o755
 
 # --- Content constants ---
-EXPECTED_SHA256 = "7a2a856b2c8e5d9ef64d6e98cd964dc9f6f7b8dfa8707d0fbde73e65600d588d"
-EXPECTED_SIZE = 415_880
+EXPECTED_SHA256 = "5f6b1f0484c10235ff46152c69b890f7215e71c062828cca73a051f934a0ebce"
+EXPECTED_SIZE = 596_500
 
 
 def stored_entry_path():
